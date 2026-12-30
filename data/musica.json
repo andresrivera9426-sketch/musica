@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T14:34-05:00",
+ "generado": "2026-12-30T18:23-05:00",
  "generos": [
   {
    "genero": "Indie folk / acústico",
@@ -336,10 +336,32 @@
  ],
  "novedades": [
   {
+   "id": "9yuv1m6sIHY",
+   "titulo": "Al2 El Aldeano - Hip Hop Con100cia #55",
+   "fecha": "2026-12-30",
+   "vistas": 83754,
+   "artista": "Al2 El Aldeano",
+   "genero": "Rap / hip hop en español",
+   "fuente": "rss",
+   "curador": false,
+   "canal": "AL2 \"El Aldeano\""
+  },
+  {
+   "id": "cErBEPgAQKs",
+   "titulo": "JMSN - Love Me (Lyrics)",
+   "fecha": "2026-12-30",
+   "vistas": 45132,
+   "artista": "7clouds",
+   "genero": "Lo-fi / chill / sad rap",
+   "fuente": "rss",
+   "curador": true,
+   "canal": "7clouds"
+  },
+  {
    "id": "Dahic2huQ38",
    "titulo": "Simple Plan - I'm Just a Kid (Lyrics)",
    "fecha": "2026-12-29",
-   "vistas": 15343,
+   "vistas": 65094,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -350,7 +372,7 @@
    "id": "eyp20JWKX04",
    "titulo": "SYML - \"Carry No Thing\" [Live from the Maxton Hall Premiere]",
    "fecha": "2026-12-28",
-   "vistas": 31920,
+   "vistas": 57682,
    "artista": "SYML",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -361,7 +383,7 @@
    "id": "2hElpgTRqao",
    "titulo": "Heliograph - Moonlight (Lyrics)",
    "fecha": "2026-12-28",
-   "vistas": 52661,
+   "vistas": 78710,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -372,7 +394,7 @@
    "id": "rSn9sWUOvug",
    "titulo": "doja cat - like that ( slowed + reverb )",
    "fecha": "2026-12-27",
-   "vistas": 664,
+   "vistas": 802,
    "artista": "cozy sounds.",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -383,7 +405,7 @@
    "id": "lcKK_UBQOwg",
    "titulo": "Sofi Tukker & Passion Pit - Sleepyhead 2025 (Lyrics)",
    "fecha": "2026-12-27",
-   "vistas": 39468,
+   "vistas": 42214,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -405,7 +427,7 @@
    "id": "se4xMNqmoMM",
    "titulo": "Coldplay - Princess Of China (Lyrics) ft. Rihanna",
    "fecha": "2026-12-26",
-   "vistas": 70367,
+   "vistas": 75107,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -416,7 +438,7 @@
    "id": "m7Y3f36X2kg",
    "titulo": "Al2 El Aldeano x Dj figu x Raymond Daniel - Versiculo #1",
    "fecha": "2026-12-25",
-   "vistas": 68876,
+   "vistas": 82988,
    "artista": "Al2 El Aldeano",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -427,7 +449,7 @@
    "id": "NKlCXuc5oo0",
    "titulo": "\"Atom 29\" by Sleeping At Last",
    "fecha": "2026-12-25",
-   "vistas": 42768,
+   "vistas": 66771,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -438,7 +460,7 @@
    "id": "irRqenvJZC4",
    "titulo": "Charli XCX - Boom Clap (Lyrics)",
    "fecha": "2026-12-25",
-   "vistas": 497229,
+   "vistas": 629310,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -449,7 +471,7 @@
    "id": "heylDE8tPrY",
    "titulo": "SYML - \"Something Beautiful And Bright\" [Live from the Maxton Hall Premiere]",
    "fecha": "2026-12-24",
-   "vistas": 52781,
+   "vistas": 74422,
    "artista": "SYML",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -460,7 +482,7 @@
    "id": "6mUCf1He63U",
    "titulo": "\"Atom 28\" by Sleeping At Last",
    "fecha": "2026-12-24",
-   "vistas": 54792,
+   "vistas": 83179,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -469,9 +491,9 @@
   },
   {
    "id": "GUDeEpL4XoI",
-   "titulo": "La Canción Mas Triste: PROMESA DE NAVIDAD💔(Rap Romántico 2026) Xion MC ft. Zckrap",
+   "titulo": "PROMESA DE NAVIDAD💔(Rap Romántico 2026) Xion MC ft. Zckrap",
    "fecha": "2026-12-24",
-   "vistas": 3724,
+   "vistas": 4173,
    "artista": "Xion MC",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -482,7 +504,7 @@
    "id": "YYCtDMgaCVc",
    "titulo": "LANY - When Did You Stop Loving Me (Lyrics)",
    "fecha": "2026-12-24",
-   "vistas": 6538,
+   "vistas": 7142,
    "artista": "IndieAir",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -493,7 +515,7 @@
    "id": "ejgHw50M_Ck",
    "titulo": "Coldplay - Yellow (Lyrics)",
    "fecha": "2026-12-24",
-   "vistas": 364571,
+   "vistas": 426559,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -504,7 +526,7 @@
    "id": "q7uVnBqTuJk",
    "titulo": "SYML - \"How Did You Save Me - from Maxton Hall\" [Official Music Video]",
    "fecha": "2026-12-23",
-   "vistas": 328880,
+   "vistas": 434741,
    "artista": "SYML",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -515,7 +537,7 @@
    "id": "1epgeSIzX6Q",
    "titulo": "\"Atom 27\" by Sleeping At Last",
    "fecha": "2026-12-23",
-   "vistas": 23886,
+   "vistas": 26157,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -526,7 +548,7 @@
    "id": "IAVbRuDyw5Y",
    "titulo": "EMIN - Kamin (Lyrics) ft. JONY",
    "fecha": "2026-12-23",
-   "vistas": 426546,
+   "vistas": 487808,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -537,7 +559,7 @@
    "id": "dS5xBNzUfdc",
    "titulo": "\"Atom 26\" by Sleeping At Last",
    "fecha": "2026-12-22",
-   "vistas": 98949,
+   "vistas": 114555,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -548,7 +570,7 @@
    "id": "yeCNurr6ikE",
    "titulo": "aespa - Hold On Tight (Lyrics)",
    "fecha": "2026-12-22",
-   "vistas": 71017,
+   "vistas": 73205,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -559,7 +581,7 @@
    "id": "YhEutSmUIZY",
    "titulo": "\"Atom 25\" by Sleeping At Last",
    "fecha": "2026-12-21",
-   "vistas": 4512,
+   "vistas": 4656,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -570,7 +592,7 @@
    "id": "Jhl0UI1tLmw",
    "titulo": "RY X - Howling - Live at YARD Festival, The White Sand Mountains, Portugal 2026",
    "fecha": "2026-12-21",
-   "vistas": 15253,
+   "vistas": 16170,
    "artista": "RY X",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -581,7 +603,7 @@
    "id": "v0YL4bZoWvo",
    "titulo": "mike. - woosah (Lyrics)",
    "fecha": "2026-12-21",
-   "vistas": 38779,
+   "vistas": 39473,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -592,7 +614,7 @@
    "id": "heTpOhwktIY",
    "titulo": "Canciones de Navidad Cristianas | Nos Ha Nacido un Niño | Generación 12 - Mission Música",
    "fecha": "2026-12-20",
-   "vistas": 17895,
+   "vistas": 18101,
    "artista": "Generación 12",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -603,7 +625,7 @@
    "id": "4hPi_DQKOXw",
    "titulo": "\"Atom 24\" by Sleeping At Last",
    "fecha": "2026-12-20",
-   "vistas": 71979,
+   "vistas": 74488,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -614,7 +636,7 @@
    "id": "YJcq8zOW3FE",
    "titulo": "alicia keys - that's how strong my love is ( slowed + reverb )",
    "fecha": "2026-12-20",
-   "vistas": 517,
+   "vistas": 537,
    "artista": "cozy sounds.",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -625,7 +647,7 @@
    "id": "z8HuS4YyhQg",
    "titulo": "Tim Sooley - Open Your Eyes (Lyrics) [7clouds Release]",
    "fecha": "2026-12-20",
-   "vistas": 80217,
+   "vistas": 81930,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -636,7 +658,7 @@
    "id": "Y2Ns0GOYdwQ",
    "titulo": "Al2 El Aldeano & Raymond Daniel - Hip Hop Con100cia #54",
    "fecha": "2026-12-19",
-   "vistas": 381496,
+   "vistas": 440124,
    "artista": "Al2 El Aldeano",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -647,7 +669,7 @@
    "id": "yGb-ke5kR6A",
    "titulo": "\"Atom 23\" by Sleeping At Last",
    "fecha": "2026-12-19",
-   "vistas": 189550,
+   "vistas": 200378,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -658,7 +680,7 @@
    "id": "8PVX9AdsA_g",
    "titulo": "Cardi B - AH HA (Lyrics)",
    "fecha": "2026-12-19",
-   "vistas": 155829,
+   "vistas": 164292,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -669,7 +691,7 @@
    "id": "UffWlWYHePk",
    "titulo": "☄︎ ◌ ∴ ◌ ⊹ ✹ ◌ ˚  |  24/7 Music",
    "fecha": "2026-12-18",
-   "vistas": 8874,
+   "vistas": 9511,
    "artista": "Novo Amor",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -680,7 +702,7 @@
    "id": "7NY21z686vg",
    "titulo": "SYML - How Did You Save Me [Deutsches Lyric Video]",
    "fecha": "2026-12-18",
-   "vistas": 9186,
+   "vistas": 9461,
    "artista": "SYML",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -691,7 +713,7 @@
    "id": "OwYi9T1_32M",
    "titulo": "SYML - How Did You Save Me [Official Lyric Video]",
    "fecha": "2026-12-18",
-   "vistas": 320698,
+   "vistas": 329292,
    "artista": "SYML",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -702,7 +724,7 @@
    "id": "Vhhdp6lsGT4",
    "titulo": "SYML - How Did You Save Me [Español Lyric Video]",
    "fecha": "2026-12-18",
-   "vistas": 29133,
+   "vistas": 30247,
    "artista": "SYML",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -713,7 +735,7 @@
    "id": "dkL20YoKeBA",
    "titulo": "Al2 El Aldeano & Raymond Daniel - Una Vez",
    "fecha": "2026-12-18",
-   "vistas": 43661,
+   "vistas": 45224,
    "artista": "Al2 El Aldeano",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -724,7 +746,7 @@
    "id": "mOORr37X3N0",
    "titulo": "\"Atom 22\" by Sleeping At Last",
    "fecha": "2026-12-18",
-   "vistas": 48861,
+   "vistas": 54954,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -735,7 +757,7 @@
    "id": "GSs3wWdC2Ik",
    "titulo": "✳︎ ◌ ⌇ ⟡ ⌇ ⋆ ✹ ✹ ⌁ ˚  |  24/7 Music",
    "fecha": "2026-12-18",
-   "vistas": 1915,
+   "vistas": 1997,
    "artista": "Lowswimmer",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -746,7 +768,7 @@
    "id": "zaenltHhGQg",
    "titulo": "Goo Goo Dolls - Christmas Don't Be Late (Official Lyric Video)",
    "fecha": "2026-12-18",
-   "vistas": 28022,
+   "vistas": 28499,
    "artista": "Goo Goo Dolls",
    "genero": "Pop / rock en inglés",
    "fuente": "rss",
@@ -757,7 +779,7 @@
    "id": "DXud1f6PujI",
    "titulo": "CKay - Emiliana (Lyrics)",
    "fecha": "2026-12-18",
-   "vistas": 91715,
+   "vistas": 93516,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -768,7 +790,7 @@
    "id": "d6VbOy5P7hE",
    "titulo": "\"Atom 21\" by Sleeping At Last",
    "fecha": "2026-12-17",
-   "vistas": 199353,
+   "vistas": 256491,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -779,7 +801,7 @@
    "id": "CKrI1Xz0FVs",
    "titulo": "Kehlani - Gangsta (Lyrics)",
    "fecha": "2026-12-17",
-   "vistas": 126558,
+   "vistas": 134236,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -790,7 +812,7 @@
    "id": "aSMdyQQmh9I",
    "titulo": "SYML - \"Where's My Love\" [Live from the Maxton Hall Premiere]",
    "fecha": "2026-12-16",
-   "vistas": 3383370,
+   "vistas": 3746078,
    "artista": "SYML",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -801,7 +823,7 @@
    "id": "5Ap3qIi6wpE",
    "titulo": "\"Atom 20\" by Sleeping At Last",
    "fecha": "2026-12-16",
-   "vistas": 3556,
+   "vistas": 3610,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -812,7 +834,7 @@
    "id": "7E1V6swPvxs",
    "titulo": "RY X - Feeling - Live at YARD Festival, White Sand Mountains, Portugal 2026",
    "fecha": "2026-12-16",
-   "vistas": 174602,
+   "vistas": 190007,
    "artista": "RY X",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -823,7 +845,7 @@
    "id": "56bugdgeoPQ",
    "titulo": "Best Indie Music 2026 • Top 50 Songs ✨ • An alexrainbirdMusic Playlist",
    "fecha": "2026-12-16",
-   "vistas": 37743,
+   "vistas": 40686,
    "artista": "alexrainbirdMusic",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -834,7 +856,7 @@
    "id": "7foKrIn38hc",
    "titulo": "Los Vaguens - California (Letra/Lyrics)",
    "fecha": "2026-12-16",
-   "vistas": 747091,
+   "vistas": 768226,
    "artista": "7clouds",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -845,7 +867,7 @@
    "id": "_wo9Hd_RDIs",
    "titulo": "\"Atom 19\" by Sleeping At Last",
    "fecha": "2026-12-15",
-   "vistas": 3898,
+   "vistas": 3930,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -853,21 +875,10 @@
    "canal": "Sleeping At Last"
   },
   {
-   "id": "gaF2__ttumA",
-   "titulo": "Krewella - Alive (Lyrics)",
-   "fecha": "2026-12-15",
-   "vistas": 87648,
-   "artista": "7clouds",
-   "genero": "Lo-fi / chill / sad rap",
-   "fuente": "rss",
-   "curador": true,
-   "canal": "7clouds"
-  },
-  {
    "id": "daYpdFJToO8",
    "titulo": "Al2 El Aldeano & Raymond Daniel - HipHop Con100cia #53",
    "fecha": "2026-12-14",
-   "vistas": 129733,
+   "vistas": 135710,
    "artista": "Al2 El Aldeano",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -878,7 +889,7 @@
    "id": "5tEwVOACJMM",
    "titulo": "\"Atom 18\" by Sleeping At Last",
    "fecha": "2026-12-14",
-   "vistas": 6323,
+   "vistas": 6368,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -889,7 +900,7 @@
    "id": "f-g5MN9zo7s",
    "titulo": "Behind The Scenes “Te Secó Mi Sombra” - Jesús Adrián Romero, Matisse",
    "fecha": "2026-12-14",
-   "vistas": 17429,
+   "vistas": 18105,
    "artista": "Jesús Adrián Romero",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -900,7 +911,7 @@
    "id": "waASLbRFVL0",
    "titulo": "Tiny Habits - Anything He Was (Lyrics)",
    "fecha": "2026-12-14",
-   "vistas": 10039,
+   "vistas": 10116,
    "artista": "IndieAir",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -911,7 +922,7 @@
    "id": "wyVRjd-yopM",
    "titulo": "Companion - Only Yours",
    "fecha": "2026-12-14",
-   "vistas": 8337,
+   "vistas": 8542,
    "artista": "alexrainbirdMusic",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -922,7 +933,7 @@
    "id": "5Q-l_rEB8Sw",
    "titulo": "Goo Goo Dolls - Let It Snow (Official Lyric Video)",
    "fecha": "2026-12-12",
-   "vistas": 100851,
+   "vistas": 101011,
    "artista": "Goo Goo Dolls",
    "genero": "Pop / rock en inglés",
    "fuente": "rss",
@@ -933,7 +944,7 @@
    "id": "lvRunqwOoPo",
    "titulo": "\"Parallel Universe (Philia)\" by Sleeping At Last (Lyric Video)",
    "fecha": "2026-12-11",
-   "vistas": 36791,
+   "vistas": 37350,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -944,7 +955,7 @@
    "id": "oYcpgkvHUo0",
    "titulo": "QUISIERA AMARTE MÁS ❤️ (Rap Romántico 2027) Xion MC ft. Zckrap (Video Oficial)",
    "fecha": "2026-12-11",
-   "vistas": 5415,
+   "vistas": 5501,
    "artista": "Xion MC",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -955,7 +966,7 @@
    "id": "7CdASs5cadk",
    "titulo": "Al2 EL Aldeano & Raymond Daniel - Lejos De Mi",
    "fecha": "2026-12-10",
-   "vistas": 71509,
+   "vistas": 73001,
    "artista": "Al2 El Aldeano",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -966,7 +977,7 @@
    "id": "BllpdaoR_SI",
    "titulo": "RY X - Lencois (Love Me) Notre Dame Remix, Live at YARD Festival White Sand Mountains, Portugal 2026",
    "fecha": "2026-12-10",
-   "vistas": 140093,
+   "vistas": 140497,
    "artista": "RY X",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -977,7 +988,7 @@
    "id": "GShSrwgHle4",
    "titulo": "CHPTRS CHRISTMAS COLLECTION - INSTRUMENTAL",
    "fecha": "2026-12-10",
-   "vistas": 795,
+   "vistas": 816,
    "artista": "WE ARE CHPTRS",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -988,7 +999,7 @@
    "id": "fqWNg6EFTx4",
    "titulo": "quiet winter days ☕❄️ • an indie/folk/chill playlist",
    "fecha": "2026-12-09",
-   "vistas": 78507,
+   "vistas": 81905,
    "artista": "alexrainbirdMusic",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -999,7 +1010,7 @@
    "id": "R8lVCsypW_I",
    "titulo": "CHPTRS CHRISTMAS COLLECTION",
    "fecha": "2026-12-08",
-   "vistas": 1128,
+   "vistas": 1136,
    "artista": "WE ARE CHPTRS",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1010,7 +1021,7 @@
    "id": "Ct36v7xrskA",
    "titulo": "Él Nos Ama - Enoc Parra | Letra",
    "fecha": "2026-12-08",
-   "vistas": 537,
+   "vistas": 566,
    "artista": "Cristianos Music Oficial",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -1021,7 +1032,7 @@
    "id": "F-pJ74JGNqw",
    "titulo": "RY X - Only - Live at YARD Festival, The White Sand Mountains, Portugal 2026",
    "fecha": "2026-12-07",
-   "vistas": 139160,
+   "vistas": 150367,
    "artista": "RY X",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1032,7 +1043,7 @@
    "id": "8E92aMd_d7Q",
    "titulo": "t-pain - i'm sprung ( slowed + reverb )",
    "fecha": "2026-12-05",
-   "vistas": 351,
+   "vistas": 361,
    "artista": "cozy sounds.",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -1043,7 +1054,7 @@
    "id": "bZVkrJBjwhE",
    "titulo": "22, A Million 10th Anniversary Vinyl Edition: The Making Of",
    "fecha": "2026-12-04",
-   "vistas": 172439,
+   "vistas": 174957,
    "artista": "Bon Iver",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1054,7 +1065,7 @@
    "id": "yArZV_W6kyI",
    "titulo": "Nanpa Básico, Luis Alfonso - Se te hizo tarde (Letra/Lyrics)",
    "fecha": "2026-12-04",
-   "vistas": 25977,
+   "vistas": 26677,
    "artista": "Nanpa Básico",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -1065,7 +1076,7 @@
    "id": "DnWoBU-bfFw",
    "titulo": "Chance Peña - Spinning (Live From Paris - Official Audio)",
    "fecha": "2026-12-04",
-   "vistas": 6209,
+   "vistas": 6294,
    "artista": "Chance Peña",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1076,7 +1087,7 @@
    "id": "Kk3JWFGnNO0",
    "titulo": "Chance Peña - i am not who i was (Live From Paris - Official Audio)",
    "fecha": "2026-12-04",
-   "vistas": 5069,
+   "vistas": 5151,
    "artista": "Chance Peña",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1087,7 +1098,7 @@
    "id": "L_Nx_7eYT-Q",
    "titulo": "Chance Peña - The Mountain Is You (Live From Paris - Official Audio)",
    "fecha": "2026-12-04",
-   "vistas": 7395,
+   "vistas": 7496,
    "artista": "Chance Peña",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1098,7 +1109,7 @@
    "id": "MZPryXvrDtc",
    "titulo": "Chance Peña - Sleep Deprivation (Live From Paris - Official Audio)",
    "fecha": "2026-12-04",
-   "vistas": 2694,
+   "vistas": 2735,
    "artista": "Chance Peña",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1109,7 +1120,7 @@
    "id": "7826VEpFHeU",
    "titulo": "Chance Peña - Cold (Live From Paris - Official Audio)",
    "fecha": "2026-12-04",
-   "vistas": 1675,
+   "vistas": 1708,
    "artista": "Chance Peña",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1120,7 +1131,7 @@
    "id": "R06c4BtsQzg",
    "titulo": "Chance Peña - Bones (Live From Paris - Official Audio)",
    "fecha": "2026-12-04",
-   "vistas": 2413,
+   "vistas": 2446,
    "artista": "Chance Peña",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1131,7 +1142,7 @@
    "id": "atVp8JVcUYo",
    "titulo": "Chance Peña - Good Love Die (Live From Paris - Official Audio)",
    "fecha": "2026-12-04",
-   "vistas": 3464,
+   "vistas": 3570,
    "artista": "Chance Peña",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1142,7 +1153,7 @@
    "id": "4mW1Lv-49BU",
    "titulo": "Chance Peña - The Voyager (Live From Paris - Official Audio)",
    "fecha": "2026-12-04",
-   "vistas": 5383,
+   "vistas": 5458,
    "artista": "Chance Peña",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1153,7 +1164,7 @@
    "id": "BB2j5Rgwaq0",
    "titulo": "Chance Peña - Make Way For The Feeling (Live From Paris - Official Audio)",
    "fecha": "2026-12-04",
-   "vistas": 1768,
+   "vistas": 1822,
    "artista": "Chance Peña",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1164,7 +1175,7 @@
    "id": "MOUktjf5QU0",
    "titulo": "Chance Peña - In My Room (Live From Paris - Official Audio)",
    "fecha": "2026-12-04",
-   "vistas": 17406,
+   "vistas": 17578,
    "artista": "Chance Peña",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1175,7 +1186,7 @@
    "id": "jxn8PCVLOHc",
    "titulo": "Chance Peña - Suddenly (Live From Paris - Official Audio)",
    "fecha": "2026-12-04",
-   "vistas": 3660,
+   "vistas": 3706,
    "artista": "Chance Peña",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1186,7 +1197,7 @@
    "id": "0d3b_PeCcKs",
    "titulo": "“Me Quedo o Me Voy” Trend - Jesús Adrián Romero, Matisse",
    "fecha": "2026-12-04",
-   "vistas": 15114,
+   "vistas": 15335,
    "artista": "Jesús Adrián Romero",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -1197,7 +1208,7 @@
    "id": "6a74pHL7dmc",
    "titulo": "MI CORAZÓN ROMPISTE💔 (Rap Romántico 2027) Xion MC ft. Zckrap",
    "fecha": "2026-12-04",
-   "vistas": 6403,
+   "vistas": 6453,
    "artista": "Xion MC",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -1208,7 +1219,7 @@
    "id": "-f1dhzVuFng",
    "titulo": "Bon Iver Station",
    "fecha": "2026-12-03",
-   "vistas": 61646,
+   "vistas": 62941,
    "artista": "Bon Iver",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1219,7 +1230,7 @@
    "id": "X2cdlHUnjB4",
    "titulo": "Un Corazón - Tiempo con Dios | Sesión en Vivo",
    "fecha": "2026-12-03",
-   "vistas": 189968,
+   "vistas": 193689,
    "artista": "Un Corazón",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -1230,7 +1241,7 @@
    "id": "Fr20NOK-_Hc",
    "titulo": "Al2 El Aldeano & Raymond Daniel - Loco",
    "fecha": "2026-12-03",
-   "vistas": 69930,
+   "vistas": 70560,
    "artista": "Al2 El Aldeano",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -1241,7 +1252,7 @@
    "id": "mtjTq-U7bZY",
    "titulo": "Acoustic Christmas 2026 🎄 • A Calm & Chill Festive Folk Playlist",
    "fecha": "2026-12-03",
-   "vistas": 158542,
+   "vistas": 159323,
    "artista": "alexrainbirdMusic",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1252,7 +1263,7 @@
    "id": "RBMzFlBqS6g",
    "titulo": "RY X - Live at YARD Festival - The White Sand Mountains, Portugal 2026",
    "fecha": "2026-12-02",
-   "vistas": 339362,
+   "vistas": 342043,
    "artista": "RY X",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1263,7 +1274,7 @@
    "id": "9F6UScnm_7w",
    "titulo": "emma miller - December",
    "fecha": "2026-12-01",
-   "vistas": 11406,
+   "vistas": 11561,
    "artista": "alexrainbirdMusic",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1274,7 +1285,7 @@
    "id": "gZXS-QwWy7s",
    "titulo": "Indie/Rock/Alternative Compilation • December 2026 ❄️ (new discoveries | 1.5-hour playlist)",
    "fecha": "2026-11-30",
-   "vistas": 36972,
+   "vistas": 37836,
    "artista": "alexrainbirdMusic",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1285,7 +1296,7 @@
    "id": "s0sI87MEJXQ",
    "titulo": "Henry Verus - State Street/Rocketwoman (Lyrics)",
    "fecha": "2026-11-29",
-   "vistas": 5104,
+   "vistas": 5135,
    "artista": "IndieAir",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1296,7 +1307,7 @@
    "id": "oiM2m8H3iOk",
    "titulo": "Nanpa Básico, Luis Alfonso - Se te hizo tarde (Video Oficial)",
    "fecha": "2026-11-27",
-   "vistas": 2564232,
+   "vistas": 2608149,
    "artista": "Nanpa Básico",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -1318,7 +1329,7 @@
    "id": "ZVvlCy99AQg",
    "titulo": "James Blunt - Another Year (Official Music Video)",
    "fecha": "2026-11-27",
-   "vistas": 2316636,
+   "vistas": 2346057,
    "artista": "James Blunt",
    "genero": "Pop / rock en inglés",
    "fuente": "rss",
@@ -1329,7 +1340,7 @@
    "id": "Wy343FIYAy0",
    "titulo": "Indie/Pop/Folk Compilation • December 2026 ❄️ (new discoveries | 3-hour playlist)",
    "fecha": "2026-11-27",
-   "vistas": 276298,
+   "vistas": 287201,
    "artista": "alexrainbirdMusic",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1340,7 +1351,7 @@
    "id": "2XdPlgeg71Y",
    "titulo": "Harry Styles - Coming Up Roses (Live from Funkhaus)",
    "fecha": "2026-11-25",
-   "vistas": 2728355,
+   "vistas": 2759495,
    "artista": "Harry Styles",
    "genero": "Pop / rock en inglés",
    "fuente": "rss",
@@ -1351,7 +1362,7 @@
    "id": "hEgcBog6R8o",
    "titulo": "livingthing - collagen (Lyrics)",
    "fecha": "2026-11-25",
-   "vistas": 6202,
+   "vistas": 6237,
    "artista": "IndieAir",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1362,7 +1373,7 @@
    "id": "UVngia3Pa60",
    "titulo": "Maddy May - as you are",
    "fecha": "2026-11-25",
-   "vistas": 8067,
+   "vistas": 8112,
    "artista": "alexrainbirdMusic",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1373,7 +1384,7 @@
    "id": "k_hn0lOdd7g",
    "titulo": "Hollow Coves x Greenpeace - Coastline (Save Scott Reef)",
    "fecha": "2026-11-24",
-   "vistas": 1526530,
+   "vistas": 1549792,
    "artista": "Hollow Coves",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1384,7 +1395,7 @@
    "id": "GWfuorNxXkA",
    "titulo": "Praise The Lord Hallelujah Amen - Song Story | Hillsong Worship",
    "fecha": "2026-11-23",
-   "vistas": 26737,
+   "vistas": 26960,
    "artista": "Hillsong Worship",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -1395,7 +1406,7 @@
    "id": "es-DP3nDBg8",
    "titulo": "Winter 24/7 Radio ❄️ chill acoustic/indie folk music for work and relax • alexrainbirdRadio",
    "fecha": "2026-11-23",
-   "vistas": 66718,
+   "vistas": 68866,
    "artista": "alexrainbirdMusic",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1406,7 +1417,7 @@
    "id": "uYZxYPoOC5k",
    "titulo": "Nambyar - Nomad",
    "fecha": "2026-11-23",
-   "vistas": 10168,
+   "vistas": 10262,
    "artista": "alexrainbirdMusic",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1417,7 +1428,7 @@
    "id": "AlI4hffIHAk",
    "titulo": "Ruby Morgan - effortlessly (Lyrics)",
    "fecha": "2026-11-22",
-   "vistas": 6563,
+   "vistas": 6587,
    "artista": "IndieAir",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1428,7 +1439,7 @@
    "id": "Fz0q8evZj64",
    "titulo": "jordin sparks - tattoo ( slowed + reverb )",
    "fecha": "2026-11-21",
-   "vistas": 510,
+   "vistas": 518,
    "artista": "cozy sounds.",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -1439,7 +1450,7 @@
    "id": "-rJrIgbMe-I",
    "titulo": "Al2 El Aldeano & Dj Figu - HipHop Con100cia #52",
    "fecha": "2026-11-20",
-   "vistas": 216000,
+   "vistas": 220623,
    "artista": "Al2 El Aldeano",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -1450,7 +1461,7 @@
    "id": "TEqT0IgijWI",
    "titulo": "Nanpa Básico, Luis Alfonso - Se te hizo tarde (Adelanto)",
    "fecha": "2026-11-20",
-   "vistas": 114739,
+   "vistas": 114857,
    "artista": "Nanpa Básico",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -1461,7 +1472,7 @@
    "id": "Q0fPk6ZfzZE",
    "titulo": "Why Your Chorus Sounds Thin (And How to Fix It)",
    "fecha": "2026-11-20",
-   "vistas": 1146,
+   "vistas": 1149,
    "artista": "WE ARE CHPTRS",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1472,7 +1483,7 @@
    "id": "1agsmM1TWqY",
    "titulo": "Sink Or Swim - Instrumental",
    "fecha": "2026-11-20",
-   "vistas": 1294,
+   "vistas": 1312,
    "artista": "WE ARE CHPTRS",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1483,7 +1494,7 @@
    "id": "nUjyJDmQ1Nw",
    "titulo": "Sink Or Swim",
    "fecha": "2026-11-20",
-   "vistas": 7894,
+   "vistas": 7937,
    "artista": "WE ARE CHPTRS",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1494,7 +1505,7 @@
    "id": "rEwfqDbU74w",
    "titulo": "Indie Christmas 2026 🎄 • A Festive Pop/Rock Playlist",
    "fecha": "2026-11-18",
-   "vistas": 85185,
+   "vistas": 85503,
    "artista": "alexrainbirdMusic",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1505,7 +1516,7 @@
    "id": "yt8rPSEDZ2Y",
    "titulo": "Indie Folk Compilation • Winter 2026/2027 ❄️ (new discoveries | 3-hour playlist)",
    "fecha": "2026-11-13",
-   "vistas": 168406,
+   "vistas": 170666,
    "artista": "alexrainbirdMusic",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1516,7 +1527,7 @@
    "id": "wSNgLyO8Xuo",
    "titulo": "RY X - Lay (Official Film)",
    "fecha": "2026-11-10",
-   "vistas": 588082,
+   "vistas": 611257,
    "artista": "RY X",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1527,7 +1538,7 @@
    "id": "G9pZYQ2hpEw",
    "titulo": "chris brown - with you ( slowed + reverb )",
    "fecha": "2026-11-07",
-   "vistas": 679,
+   "vistas": 686,
    "artista": "cozy sounds.",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -1538,7 +1549,7 @@
    "id": "k72ZyjxAf6Q",
    "titulo": "BoomBarDeo 2 - Al2 El Aldeano & Raymond Daniel (Video Oficial)",
    "fecha": "2026-11-06",
-   "vistas": 335186,
+   "vistas": 339135,
    "artista": "Al2 El Aldeano",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -1549,7 +1560,7 @@
    "id": "52Xc0MPjTRg",
    "titulo": "Ali Gatie - Coming Back To You (Official Lyric Video)",
    "fecha": "2026-11-06",
-   "vistas": 29876,
+   "vistas": 30153,
    "artista": "Ali Gatie",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -1560,7 +1571,7 @@
    "id": "X-7qMDpy0Uw",
    "titulo": "Ben Kessler - Cursive (Lyrics)",
    "fecha": "2026-11-05",
-   "vistas": 5686,
+   "vistas": 5711,
    "artista": "IndieAir",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1571,7 +1582,7 @@
    "id": "c4oXaH3lQnI",
    "titulo": "Hollow Coves - Purple (Live in São Paulo)",
    "fecha": "2026-11-04",
-   "vistas": 12416,
+   "vistas": 12510,
    "artista": "Hollow Coves",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1582,7 +1593,7 @@
    "id": "cjWXFp5yOgE",
    "titulo": "How I Built a Sea of Vocals in ProTools (without using A.I)",
    "fecha": "2026-11-03",
-   "vistas": 866,
+   "vistas": 868,
    "artista": "WE ARE CHPTRS",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1593,7 +1604,7 @@
    "id": "27rYVS3A8uk",
    "titulo": "Nanpa Básico, Kapo, SOG - Cóbrame tú (Letra/Lyrics)",
    "fecha": "2026-11-01",
-   "vistas": 56094,
+   "vistas": 56519,
    "artista": "Nanpa Básico",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -1604,7 +1615,7 @@
    "id": "-9K7elEh9mc",
    "titulo": "Hermoso Momento + Océanos | Catalina Castaño",
    "fecha": "2026-10-30",
-   "vistas": 18968,
+   "vistas": 19211,
    "artista": "Catalina Castaño",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -1615,7 +1626,7 @@
    "id": "NGrbz4lXsvY",
    "titulo": "Ali Gatie - Let Go (Official Lyric Video)",
    "fecha": "2026-10-30",
-   "vistas": 26641,
+   "vistas": 26784,
    "artista": "Ali Gatie",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -1626,7 +1637,7 @@
    "id": "fL3w-PsFjqE",
    "titulo": "Hollow Coves - Moments (Live in São Paulo)",
    "fecha": "2026-10-28",
-   "vistas": 17617,
+   "vistas": 17719,
    "artista": "Hollow Coves",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1637,7 +1648,7 @@
    "id": "yfR3iS8zA-Y",
    "titulo": "Joshua Slone - Are We Ever Gonna Work Out, Baby (Lyrics)",
    "fecha": "2026-10-28",
-   "vistas": 9722,
+   "vistas": 9757,
    "artista": "IndieAir",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1648,7 +1659,7 @@
    "id": "M4qX5wzx-wY",
    "titulo": "Harry Styles - Coming Up Roses (Official Video)",
    "fecha": "2026-10-26",
-   "vistas": 26174534,
+   "vistas": 26489727,
    "artista": "Harry Styles",
    "genero": "Pop / rock en inglés",
    "fuente": "rss",
@@ -1659,7 +1670,7 @@
    "id": "f3I4h8GI4yo",
    "titulo": "usher - hey daddy (daddy's home) ( slowed + reverb )",
    "fecha": "2026-10-24",
-   "vistas": 1144,
+   "vistas": 1159,
    "artista": "cozy sounds.",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -1670,7 +1681,7 @@
    "id": "cb6UK4-bdu8",
    "titulo": "Nanpa Básico, Kapo, SOG - Cóbrame tú (Video Oficial)",
    "fecha": "2026-10-23",
-   "vistas": 1437382,
+   "vistas": 1446299,
    "artista": "Nanpa Básico",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -1681,7 +1692,7 @@
    "id": "E7417hTaCm4",
    "titulo": "Ali Gatie - Is Your Heart Still In It? (Official Lyric Video)",
    "fecha": "2026-10-23",
-   "vistas": 34658,
+   "vistas": 34980,
    "artista": "Ali Gatie",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -1692,7 +1703,7 @@
    "id": "8tI_u1UAlyo",
    "titulo": "Nanpa Básico, Kapo, SOG - Cóbrame tú (Adelanto)",
    "fecha": "2026-10-22",
-   "vistas": 23459,
+   "vistas": 23480,
    "artista": "Nanpa Básico",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -1703,7 +1714,7 @@
    "id": "0aNSM-mnOjE",
    "titulo": "Hollow Coves - Anew (Live in São Paulo)",
    "fecha": "2026-10-16",
-   "vistas": 16902,
+   "vistas": 16965,
    "artista": "Hollow Coves",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1714,7 +1725,7 @@
    "id": "RD_MeGXLvWs",
    "titulo": "Ali Gatie - Crazy In Love (Official Lyric Video)",
    "fecha": "2026-10-16",
-   "vistas": 25974,
+   "vistas": 26104,
    "artista": "Ali Gatie",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -1725,7 +1736,7 @@
    "id": "cOpZ-uuJO8M",
    "titulo": "\"Nine\" by Sleeping At Last (Lyric Video)",
    "fecha": "2026-10-15",
-   "vistas": 9599,
+   "vistas": 9631,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1736,7 +1747,7 @@
    "id": "FJNVfkAKEPc",
    "titulo": "\"Eight\" by Sleeping At Last (Lyric Video)",
    "fecha": "2026-10-15",
-   "vistas": 7202,
+   "vistas": 7225,
    "artista": "Sleeping At Last",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1747,7 +1758,7 @@
    "id": "pwWnl0gBKt8",
    "titulo": "RY X - Holy Water (Official Music Video)",
    "fecha": "2026-10-15",
-   "vistas": 576374,
+   "vistas": 593019,
    "artista": "RY X",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1758,7 +1769,7 @@
    "id": "5SyzAvKSwhQ",
    "titulo": "Revela A Cristo - Isaac Salinas (Acústico) | Letra",
    "fecha": "2026-10-13",
-   "vistas": 698,
+   "vistas": 704,
    "artista": "Cristianos Music Oficial",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -1769,7 +1780,7 @@
    "id": "4pRN-KHcsjQ",
    "titulo": "Querida - Kevz",
    "fecha": "2026-10-10",
-   "vistas": 107930,
+   "vistas": 108612,
    "artista": "Kevin & Karla",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -1780,7 +1791,7 @@
    "id": "Bn4N20A-UD8",
    "titulo": "usher - my boo ft. alicia keys ( slowed + reverb )",
    "fecha": "2026-10-10",
-   "vistas": 418,
+   "vistas": 420,
    "artista": "cozy sounds.",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -1791,7 +1802,7 @@
    "id": "Tv055L7IBrQ",
    "titulo": "Medium Build - Home Depot (Lyrics)",
    "fecha": "2026-10-04",
-   "vistas": 11561,
+   "vistas": 11601,
    "artista": "IndieAir",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1802,7 +1813,7 @@
    "id": "zBv9788Dx5M",
    "titulo": "Nanpa Básico, SOG - No me morí (Letra/Lyrics)",
    "fecha": "2026-10-02",
-   "vistas": 140209,
+   "vistas": 141242,
    "artista": "Nanpa Básico",
    "genero": "Rap / hip hop en español",
    "fuente": "rss",
@@ -1813,7 +1824,7 @@
    "id": "8R6vwDJ3lss",
    "titulo": "Kodaline - \"All I'll Ever Need\" (Official Music Video)",
    "fecha": "2026-10-02",
-   "vistas": 67598,
+   "vistas": 67907,
    "artista": "Kodaline",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1824,7 +1835,7 @@
    "id": "99aW38_fAPo",
    "titulo": "Novo Amor & Yvette Young - black33 (cabin version)",
    "fecha": "2026-09-30",
-   "vistas": 29123,
+   "vistas": 29254,
    "artista": "Novo Amor",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1835,7 +1846,7 @@
    "id": "jzk7c1Uqt2I",
    "titulo": "Bon Iver - 22, A Million Supercut",
    "fecha": "2026-09-30",
-   "vistas": 185527,
+   "vistas": 185896,
    "artista": "Bon Iver",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1846,7 +1857,7 @@
    "id": "O2kTTI5b0Vk",
    "titulo": "Ah, Jesús (spanish version) - Kevz",
    "fecha": "2026-09-30",
-   "vistas": 171280,
+   "vistas": 172206,
    "artista": "Kevin & Karla",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -1857,7 +1868,7 @@
    "id": "1GAShB5wiFA",
    "titulo": "sean kingston - beautiful girls ( slowed + reverb )",
    "fecha": "2026-09-26",
-   "vistas": 1142,
+   "vistas": 1151,
    "artista": "cozy sounds.",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -1868,7 +1879,7 @@
    "id": "svVNA2qWVIs",
    "titulo": "Beach House - April Suzanne (Official Visualizer)",
    "fecha": "2026-09-16",
-   "vistas": 178965,
+   "vistas": 179303,
    "artista": "Beach House",
    "genero": "Dream pop / indie alternativo",
    "fuente": "rss",
@@ -1879,7 +1890,7 @@
    "id": "XzW45ReNq9Y",
    "titulo": "Hazlett - Old Salt (Official Lyric Video)",
    "fecha": "2026-09-14",
-   "vistas": 516018,
+   "vistas": 522060,
    "artista": "Hazlett",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1890,7 +1901,7 @@
    "id": "OZOTtS8Y6EE",
    "titulo": "Volvamos Al Inicio - Enoc Parra (Espontáneo) | Letra",
    "fecha": "2026-09-13",
-   "vistas": 1328,
+   "vistas": 1334,
    "artista": "Cristianos Music Oficial",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -1901,7 +1912,7 @@
    "id": "Y3em1kFGziE",
    "titulo": "earth, wind, & fire - september ( slowed + reverb )",
    "fecha": "2026-09-12",
-   "vistas": 2476,
+   "vistas": 2489,
    "artista": "cozy sounds.",
    "genero": "Lo-fi / chill / sad rap",
    "fuente": "rss",
@@ -1912,7 +1923,7 @@
    "id": "lcsemGJ-Fm8",
    "titulo": "RY X - Holy Water (Official Audio)",
    "fecha": "2026-09-09",
-   "vistas": 116267,
+   "vistas": 116392,
    "artista": "RY X",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1923,7 +1934,7 @@
    "id": "cxl31gumtiE",
    "titulo": "Novo Amor & Yvette Young - black33 (official video)",
    "fecha": "2026-09-08",
-   "vistas": 278952,
+   "vistas": 279158,
    "artista": "Novo Amor",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1934,7 +1945,7 @@
    "id": "hKRME1LuEwg",
    "titulo": "Tú y Solo Tú + Espontáneo | Catalina Castaño",
    "fecha": "2026-09-08",
-   "vistas": 24516,
+   "vistas": 24601,
    "artista": "Catalina Castaño",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -1945,7 +1956,7 @@
    "id": "bui_PF6D7eQ",
    "titulo": "Kodaline - Vultures (Official Music Video)",
    "fecha": "2026-09-04",
-   "vistas": 232085,
+   "vistas": 232556,
    "artista": "Kodaline",
    "genero": "Indie folk / acústico",
    "fuente": "rss",
@@ -1956,7 +1967,7 @@
    "id": "P1CHgj4OJoY",
    "titulo": "Viene El Mesías - Mayo Music | Letra",
    "fecha": "2026-09-04",
-   "vistas": 77209,
+   "vistas": 78420,
    "artista": "Cristianos Music Oficial",
    "genero": "Música cristiana / worship",
    "fuente": "rss",
@@ -2448,148 +2459,142 @@
  ],
  "tendencias_co": [
   {
+   "id": "KY8kJAKJa9w",
+   "titulo": "Christian Nodal - Ya No Somos Ni Seremos (LYRICS)",
+   "pos": 1,
+   "canal": "Pop Culture"
+  },
+  {
+   "id": "YAlewspZ9q4",
+   "titulo": "Romeo Santos - Que Se Mueran (Letra/Lyrics) (432Hz)",
+   "pos": 3,
+   "canal": "432Hz VIBEz"
+  },
+  {
    "id": "r39o2_VWbNY",
    "titulo": "Anuel AA - NEBLINA (Video Oficial) 🌬️❄️ | R.H.L.M 2",
-   "pos": 1,
+   "pos": 5,
    "canal": "Anuel AA"
   },
   {
-   "id": "bQvSmIhbv64",
-   "titulo": "Fuerza Regida & Grupo Frontera - Bebe Dame (Letra/Lyrics)",
-   "pos": 4,
+   "id": "FYOoUabosq0",
+   "titulo": "Prince Royce - Darte un Beso (Letra)",
+   "pos": 7,
+   "canal": "GHOSTIFY"
+  },
+  {
+   "id": "3F47HoDDe60",
+   "titulo": "MI HIJO ME DEJA SIN DINERO AL DARLE 1,000 DIAMANTES x KILL EN FREE FIRE !! - TheDonato",
+   "pos": 8,
+   "canal": "TheDonato"
+  },
+  {
+   "id": "JVV8ZGpg1nk",
+   "titulo": "Vicente Fernández - Por Tu Maldito Amor (Letra/Lyrics)",
+   "pos": 9,
    "canal": "Eternity Music"
   },
   {
-   "id": "upB8VzvXAL0",
-   "titulo": "Franco De Vita & Sin Bandera - Si La Ves (LYRICS)",
-   "pos": 8,
-   "canal": "Pop Culture"
+   "id": "o_m4TjIjuLo",
+   "titulo": "Jesse & Joy - La De La Mala Suerte (Letra)",
+   "pos": 11,
+   "canal": "Virtuau"
+  },
+  {
+   "id": "SK92e6SGW8A",
+   "titulo": "Reik - Yo Quisiera (Letra/Lyrics)",
+   "pos": 13,
+   "canal": "Urbanova"
+  },
+  {
+   "id": "imY9pktzMm4",
+   "titulo": "Rauw Alejandro, Beéle - QUÉDATE (Official Music Video)",
+   "pos": 15,
+   "canal": "Mohib Beats"
+  },
+  {
+   "id": "doIAMwjoSlY",
+   "titulo": "Ryan Castro \"Richy\" & SOG - EL TITI (Letra/Lyrics)",
+   "pos": 19,
+   "canal": "Mi Trocona Lyrics"
+  },
+  {
+   "id": "UF1DFyDHL_U",
+   "titulo": "Tony Camargo - El Año Viejo (Letra)",
+   "pos": 21,
+   "canal": "HIDEAWAY"
+  },
+  {
+   "id": "yo0lSqf-Sfk",
+   "titulo": "SIN NOMBRE X RDJAVI X NTG - EN QUEUE (NO SE SI FUE) (Visualizer)",
+   "pos": 23,
+   "canal": "Sin Nombre"
+  },
+  {
+   "id": "9yuv1m6sIHY",
+   "titulo": "Al2 El Aldeano - Hip Hop Con100cia #55",
+   "pos": 25,
+   "canal": "AL2 \"El Aldeano\""
+  },
+  {
+   "id": "AbP6s27Amss",
+   "titulo": "Blessd, Anuel AA, Kris R, Luar La L - YOGURCITO REMIX feat. ROA, Yan Block",
+   "pos": 27,
+   "canal": "Soda Bear"
+  },
+  {
+   "id": "5NDVyI8Wpes",
+   "titulo": "Dj Chawala - No Son Serios - Darly The Big Boss (Video Concierto)",
+   "pos": 29,
+   "canal": "DJ CHAWALA"
+  },
+  {
+   "id": "SvZF7TdEka0",
+   "titulo": "Ricardo Arjona - Ama de Casa (Video Oficial)",
+   "pos": 33,
+   "canal": "Ricardo Arjona"
+  },
+  {
+   "id": "wUuPSEHp_Tc",
+   "titulo": "Diomedes Díaz - Así Me Hizo Dios  (Letra)",
+   "pos": 35,
+   "canal": "Crixara"
   },
   {
    "id": "010_uiRaCSU",
    "titulo": "Ana Gabriel - Mi Talismán (Letra)",
-   "pos": 10,
+   "pos": 37,
    "canal": "Big Sound"
   },
   {
-   "id": "H_HXhztSip0",
-   "titulo": "Joe Arroyo - Tal Para Cual [Letra]",
-   "pos": 12,
-   "canal": "Latin Union"
+   "id": "e7h6Q8HaVi0",
+   "titulo": "No Doubt - Don't Speak (Sub. Español + Lyrics)",
+   "pos": 39,
+   "canal": "Marinosaurio"
   },
   {
    "id": "5ucMN_gSQvA",
    "titulo": "Maná - Labios Compartidos (Letra)",
-   "pos": 14,
+   "pos": 41,
    "canal": "Hey!"
   },
   {
-   "id": "JgSJPd-G8CM",
-   "titulo": "Polo Montañez - Un Montón De Estrellas | Letra",
-   "pos": 16,
-   "canal": "sunday"
+   "id": "rlt8aPQ9aEs",
+   "titulo": "Ayer La Vi (Turreo Edit) - Manu DJ",
+   "pos": 43,
+   "canal": "Manu DJ"
   },
   {
-   "id": "cKCFpeFEdbc",
-   "titulo": "Vicente Fernández - Un Millón de Primaveras (Letra)",
-   "pos": 18,
-   "canal": "Alligator Lyrics"
+   "id": "gOORJBEA3oU",
+   "titulo": "Nanpa Básico, Beéle - Hasta Aquí Llegué  (LETRA)",
+   "pos": 47,
+   "canal": "Colombia Beats"
   },
   {
-   "id": "CKK6LruvrwE",
-   "titulo": "Jose Luis Perales - Me llamas (Letra)",
-   "pos": 20,
-   "canal": "Retro Night"
-  },
-  {
-   "id": "vWjEBYGpnrA",
-   "titulo": "Yogurcito Remix - Blessd x Anuel AA x Kris R x Luar La L x ROA x Yan Block  (Letra)",
-   "pos": 22,
-   "canal": "Urban Fest"
-  },
-  {
-   "id": "cKrOsmY7mkY",
-   "titulo": "Clarent - Lágrimas De Alegría (Video Oficial)",
-   "pos": 24,
-   "canal": "Clarent"
-  },
-  {
-   "id": "RXbcBS5mn7E",
-   "titulo": "GRACIAS DIOS POR ESTE AÑO - JAIME EL KING (Visual)",
-   "pos": 26,
-   "canal": "Jaime El King"
-  },
-  {
-   "id": "uqbynIL8rIc",
-   "titulo": "Vivo En El Limbo - Kaleth Morales (Letra)",
-   "pos": 28,
-   "canal": "magnificent"
-  },
-  {
-   "id": "0Lz5Rnv3cpM",
-   "titulo": "Rauw Alejandro, Romeo Santos - Khé? (Letra)",
-   "pos": 30,
-   "canal": "LowDrow"
-  },
-  {
-   "id": "QJgON5c1-6E",
-   "titulo": "Maná - Labios Compartidos [video lyrics + letra]",
-   "pos": 32,
-   "canal": "Stream Lyrics"
-  },
-  {
-   "id": "xUszlZ4y-r0",
-   "titulo": "Bruno Mars - Just The Way You Are (Lyrics)",
-   "pos": 34,
-   "canal": "Airwave Trends"
-  },
-  {
-   "id": "UIHS1d-g9Pk",
-   "titulo": "Diomedes Diaz, Ivan Zuleta - Asi Me Hizo Dios (Letra/Lyrics)",
-   "pos": 36,
-   "canal": "Pulse Latin"
-  },
-  {
-   "id": "cWX7nhBxQZk",
-   "titulo": "Ricardo Montaner - La Gloria de Dios ft. Evaluna Montaner (Letra/Lyrics)",
-   "pos": 40,
-   "canal": "nostalgia lyrics."
-  },
-  {
-   "id": "wBnpIchKgfo",
-   "titulo": "🎶🚀 Tiles Hop – EDM Rhythm Challenge | Perfect Combo - Coffin Dance Song (COVER)🎶 Tiles Hop EDM Rush",
-   "pos": 41,
-   "canal": "Thomas REFRESH"
-  },
-  {
-   "id": "L22ouF7d7lQ",
-   "titulo": "Fuerza Regida, Grupo Frontera - COQUETA | Letra",
-   "pos": 42,
-   "canal": "need more"
-  },
-  {
-   "id": "W64Xs2c9GLs",
-   "titulo": "Vicente Fernández - Sublime mujer (Letra)",
-   "pos": 44,
-   "canal": "LETRAS4K"
-  },
-  {
-   "id": "CntxVfev0Ow",
-   "titulo": "CONSEGUI LA NUEVA SKIN DE LA SUBASTA CON SOLO 300 DIAMANTES EN FREE FIRE !! *exclusiva* - TheDonato",
-   "pos": 45,
-   "canal": "TheDonato"
-  },
-  {
-   "id": "Zqt2CEk5_qE",
-   "titulo": "Clean Bandit, Anne-Marie, Sean Paul - Rockabye (Lyrics)",
-   "pos": 46,
-   "canal": "7clouds TikTok "
-  },
-  {
-   "id": "TZymuZZTSfE",
-   "titulo": "Maná - Mariposa Traicionera (Letra)",
-   "pos": 48,
-   "canal": "El Fuego"
+   "id": "iI6knmoAU9U",
+   "titulo": "DE AMANECIA 🔥 AFRO HOUSE REMIX - DJ RODERICK X DJ CAMILO SANTOS (AFRO TRANCAO)",
+   "pos": 49,
+   "canal": "Dj Roderick"
   }
  ],
  "lo_mas_visto_hispano": [
@@ -2606,34 +2611,34 @@
    "canal": "Ultra Records"
   },
   {
+   "id": "r39o2_VWbNY",
+   "titulo": "Anuel AA - NEBLINA (Video Oficial) 🌬️❄️ | R.H.L.M 2",
+   "pos": 3,
+   "canal": "Anuel AA"
+  },
+  {
    "id": "3juuih0WdH8",
    "titulo": "Anuel AA - Vuelve (Video Oficial)",
-   "pos": 3,
+   "pos": 4,
    "canal": "Anuel AA"
   },
   {
    "id": "eHeZ354hKsE",
    "titulo": "FUERZA REGIDA - SUZUKI (FROM GTAVI: THE ALBUM) [OFFICIAL VIDEO]",
-   "pos": 4,
+   "pos": 5,
    "canal": "FUERZA REGIDA"
   },
   {
    "id": "QCZZwZQ4qNs",
    "titulo": "KAROL G - Si Antes Te Hubiera Conocido | Coke Studio",
-   "pos": 5,
+   "pos": 6,
    "canal": "KarolGVEVO"
   },
   {
    "id": "fRIhCiUVaKs",
    "titulo": "KAROL G, Judeline, rusowsky - BbY WOW (Visualizer)",
-   "pos": 6,
-   "canal": "KarolGVEVO"
-  },
-  {
-   "id": "vutbVGewIcg",
-   "titulo": "Anuel AA - Las Mas Bonitas Son P*tas (Video Oficial)",
    "pos": 7,
-   "canal": "Anuel AA"
+   "canal": "KarolGVEVO"
   },
   {
    "id": "ddkbVYutRXA",
@@ -2642,8 +2647,8 @@
    "canal": "FUERZA REGIDA"
   },
   {
-   "id": "TCShwfX8oJI",
-   "titulo": "Anuel AA ft Ovy On The Drums - NEBLINA ( Visualizer ) | R.H.L.M 2",
+   "id": "vutbVGewIcg",
+   "titulo": "Anuel AA - Las Mas Bonitas Son P*tas (Video Oficial)",
    "pos": 9,
    "canal": "Anuel AA"
   },
@@ -2654,64 +2659,64 @@
    "canal": "Bad Bunny"
   },
   {
+   "id": "2cfIIflIQUw",
+   "titulo": "Myke Towers - EL PADRINO (Official Music Video)",
+   "pos": 11,
+   "canal": "Myke Towers"
+  },
+  {
    "id": "kJQP7kiw5Fk",
    "titulo": "Luis Fonsi - Despacito ft. Daddy Yankee",
-   "pos": 11,
+   "pos": 12,
    "canal": "LuisFonsiVEVO"
   },
   {
    "id": "pRpeEdMmmQ0",
    "titulo": "Shakira - Waka Waka (This Time for Africa) (The Official 2010 FIFA World Cup™ Song)",
-   "pos": 12,
+   "pos": 13,
    "canal": "shakiraVEVO"
   },
   {
    "id": "iIgsCYgo5P4",
    "titulo": "Grupo Firme - El Beneficio De La Duda (Video Oficial)",
-   "pos": 13,
-   "canal": "Grupo Firme"
-  },
-  {
-   "id": "dNPkIUj1NDE",
-   "titulo": "Anuel AA - MARC ANTHONY ( Video Oficial ) | R.H.L.M 2",
    "pos": 14,
-   "canal": "Anuel AA"
-  },
-  {
-   "id": "Vr1M_l-1wjc",
-   "titulo": "Grupo Frontera x Grupo Firme - EL AMOR DE SU VIDA (Video Oficial)",
-   "pos": 15,
-   "canal": "Grupo Frontera"
+   "canal": "Grupo Firme"
   },
   {
    "id": "YtQfjSscRZA",
    "titulo": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
-   "pos": 16,
+   "pos": 15,
    "canal": "Natanael Cano"
+  },
+  {
+   "id": "Vr1M_l-1wjc",
+   "titulo": "Grupo Frontera x Grupo Firme - EL AMOR DE SU VIDA (Video Oficial)",
+   "pos": 16,
+   "canal": "Grupo Frontera"
+  },
+  {
+   "id": "TCShwfX8oJI",
+   "titulo": "Anuel AA ft Ovy On The Drums - NEBLINA ( Visualizer ) | R.H.L.M 2",
+   "pos": 17,
+   "canal": "Anuel AA"
   },
   {
    "id": "5j8fIDh1V0A",
    "titulo": "Myke Towers - TE IMAGINO (Official Music Video)",
-   "pos": 17,
+   "pos": 18,
    "canal": "Myke Towers"
+  },
+  {
+   "id": "lRWqYR3e7xE",
+   "titulo": "Don Omar - Taboo",
+   "pos": 19,
+   "canal": "DonOmarVEVO"
   },
   {
    "id": "yBLebDvxH_U",
    "titulo": "FUERZA REGIDA X NETON VEGA - LA NOCHE PERFECTA (LIVE SESSION)",
-   "pos": 18,
-   "canal": "FUERZA REGIDA"
-  },
-  {
-   "id": "2cfIIflIQUw",
-   "titulo": "Myke Towers - EL PADRINO (Official Music Video)",
-   "pos": 19,
-   "canal": "Myke Towers"
-  },
-  {
-   "id": "Hz9lhqxl_gQ",
-   "titulo": "Romeo Santos - La Diabla/Mi Santa (Official Video) ft. Tomatito",
    "pos": 20,
-   "canal": "RomeoSantosVEVO"
+   "canal": "FUERZA REGIDA"
   },
   {
    "id": "DUT5rEU6pqM",
@@ -2720,28 +2725,28 @@
    "canal": "shakiraVEVO"
   },
   {
-   "id": "mhHqonzsuoA",
-   "titulo": "Romeo Santos - Imitadora (Official Lyric Video)",
+   "id": "Hz9lhqxl_gQ",
+   "titulo": "Romeo Santos - La Diabla/Mi Santa (Official Video) ft. Tomatito",
    "pos": 22,
    "canal": "RomeoSantosVEVO"
   },
   {
+   "id": "dNPkIUj1NDE",
+   "titulo": "Anuel AA - MARC ANTHONY ( Video Oficial ) | R.H.L.M 2",
+   "pos": 23,
+   "canal": "Anuel AA"
+  },
+  {
    "id": "nNUiVCKu_9Y",
    "titulo": "Grupo Frontera, Fuerza Regida - COQUETA (Letra Oficial)",
-   "pos": 23,
+   "pos": 24,
    "canal": "FUERZA REGIDA"
   },
   {
-   "id": "wAjHQXrIj9o",
-   "titulo": "Bad Bunny ft. Bomba Estéreo - Ojitos Lindos (Video Oficial) | Un Verano Sin Ti",
-   "pos": 24,
-   "canal": "Bad Bunny"
-  },
-  {
-   "id": "lRWqYR3e7xE",
-   "titulo": "Don Omar - Taboo",
+   "id": "mhHqonzsuoA",
+   "titulo": "Romeo Santos - Imitadora (Official Lyric Video)",
    "pos": 25,
-   "canal": "DonOmarVEVO"
+   "canal": "RomeoSantosVEVO"
   },
   {
    "id": "XO1h5G6xytU",
@@ -2768,94 +2773,94 @@
    "canal": "JayWheelerVEVO"
   },
   {
+   "id": "wAjHQXrIj9o",
+   "titulo": "Bad Bunny ft. Bomba Estéreo - Ojitos Lindos (Video Oficial) | Un Verano Sin Ti",
+   "pos": 30,
+   "canal": "Bad Bunny"
+  },
+  {
+   "id": "EochZ-iyrqQ",
+   "titulo": "Ryan Castro, Kapo, Gangsta - LA VILLA (Video Oficial) | HOPI SENDÉ",
+   "pos": 31,
+   "canal": "Ryan Castro"
+  },
+  {
+   "id": "FT8HG4EOn9o",
+   "titulo": "Maná & Alejandro Fernández - Mariposa Traicionera (Video Oficial)",
+   "pos": 32,
+   "canal": "OficialMana"
+  },
+  {
+   "id": "k76BgIb89-s",
+   "titulo": "Los Ángeles Azules - Nunca Es Suficiente ft. Natalia Lafourcade (Live)",
+   "pos": 33,
+   "canal": "LosAngelesAzulesVEVO"
+  },
+  {
    "id": "F5kR7mLrX3w",
    "titulo": "Fuerza Regida - EXCESOS [Video Oficial]",
-   "pos": 30,
+   "pos": 34,
    "canal": "FUERZA REGIDA"
   },
   {
    "id": "ca48oMV59LU",
    "titulo": "KAROL G - Provenza (Official Video)",
-   "pos": 31,
-   "canal": "KarolGVEVO"
-  },
-  {
-   "id": "3inw26U-os4",
-   "titulo": "Grupo Frontera x Bad Bunny - UN X100TO (Video Oficial)",
-   "pos": 32,
-   "canal": "Grupo Frontera"
-  },
-  {
-   "id": "EochZ-iyrqQ",
-   "titulo": "Ryan Castro, Kapo, Gangsta - LA VILLA (Video Oficial) | HOPI SENDÉ",
-   "pos": 33,
-   "canal": "Ryan Castro"
-  },
-  {
-   "id": "_Jad5guA7jQ",
-   "titulo": "Grupo Firme - Herencia de Grandes - Amor De Antes (Video Oficial)",
-   "pos": 34,
-   "canal": "Grupo Firme"
-  },
-  {
-   "id": "cgEnBkmcpuQ",
-   "titulo": "CantaJuego - Soy Una Taza (Version Mexico)",
    "pos": 35,
-   "canal": "CantaJuegoVEVO"
-  },
-  {
-   "id": "k76BgIb89-s",
-   "titulo": "Los Ángeles Azules - Nunca Es Suficiente ft. Natalia Lafourcade (Live)",
-   "pos": 36,
-   "canal": "LosAngelesAzulesVEVO"
-  },
-  {
-   "id": "gFZfwWZV074",
-   "titulo": "Anuel AA, KAROL G - Secreto",
-   "pos": 37,
-   "canal": "AnuelVEVO"
-  },
-  {
-   "id": "02l4pkVdBug",
-   "titulo": "Fuerza Regida - CAPERUZA (VIDEO OFICIAL)",
-   "pos": 38,
-   "canal": "FUERZA REGIDA"
+   "canal": "KarolGVEVO"
   },
   {
    "id": "rCL8-CiGSmc",
    "titulo": "Hollywood - Peso Pluma, Estevan Plazola (Video Oficial)",
-   "pos": 39,
+   "pos": 36,
    "canal": "Peso Pluma"
   },
   {
-   "id": "p38WgakuYDo",
-   "titulo": "Bad Bunny - Moscow Mule (Video Oficial) | Un Verano Sin Ti",
-   "pos": 40,
-   "canal": "Bad Bunny"
+   "id": "cgEnBkmcpuQ",
+   "titulo": "CantaJuego - Soy Una Taza (Version Mexico)",
+   "pos": 37,
+   "canal": "CantaJuegoVEVO"
   },
   {
-   "id": "j9zK2cWrDKE",
-   "titulo": "Anuel AA ft Cosculluela, Chris Jedi | LOS DIABLOS ( Visualizer ) | R.H.L.M 2",
-   "pos": 41,
-   "canal": "Anuel AA"
+   "id": "3inw26U-os4",
+   "titulo": "Grupo Frontera x Bad Bunny - UN X100TO (Video Oficial)",
+   "pos": 38,
+   "canal": "Grupo Frontera"
+  },
+  {
+   "id": "gFZfwWZV074",
+   "titulo": "Anuel AA, KAROL G - Secreto",
+   "pos": 39,
+   "canal": "AnuelVEVO"
   },
   {
    "id": "zcq7khV_jDQ",
    "titulo": "Calibre 50 - Si Te Pudiera Mentir (LETRA)",
-   "pos": 42,
+   "pos": 40,
    "canal": "CalibreCincuentaVEVO"
+  },
+  {
+   "id": "02l4pkVdBug",
+   "titulo": "Fuerza Regida - CAPERUZA (VIDEO OFICIAL)",
+   "pos": 41,
+   "canal": "FUERZA REGIDA"
   },
   {
    "id": "dsLjyLn859g",
    "titulo": "Chayanne - Bailando Bachata (Official Video)",
-   "pos": 43,
+   "pos": 42,
    "canal": "chayanneVEVO"
   },
   {
-   "id": "FT8HG4EOn9o",
-   "titulo": "Maná & Alejandro Fernández - Mariposa Traicionera (Video Oficial)",
+   "id": "_Jad5guA7jQ",
+   "titulo": "Grupo Firme - Herencia de Grandes - Amor De Antes (Video Oficial)",
+   "pos": 43,
+   "canal": "Grupo Firme"
+  },
+  {
+   "id": "p38WgakuYDo",
+   "titulo": "Bad Bunny - Moscow Mule (Video Oficial) | Un Verano Sin Ti",
    "pos": 44,
-   "canal": "OficialMana"
+   "canal": "Bad Bunny"
   },
   {
    "id": "3BymntDAYxs",
@@ -2864,10 +2869,10 @@
    "canal": "FUERZA REGIDA"
   },
   {
-   "id": "UStUu4Ew3SU",
-   "titulo": "Fuerza Regida - ANSIEDAD (VIDEO OFICIAL)",
+   "id": "wnJ6LuUFpMo",
+   "titulo": "J Balvin, Willy William - Mi Gente (Official Video)",
    "pos": 46,
-   "canal": "FUERZA REGIDA"
+   "canal": "jbalvinVEVO"
   },
   {
    "id": "2CwK7xB9tfg",
@@ -2876,82 +2881,82 @@
    "canal": "Anuel AA"
   },
   {
-   "id": "isVVGW7MBas",
-   "titulo": "Grupo Firme - Al Final Del Día (Video Oficial)",
+   "id": "j9zK2cWrDKE",
+   "titulo": "Anuel AA ft Cosculluela, Chris Jedi | LOS DIABLOS ( Visualizer ) | R.H.L.M 2",
    "pos": 48,
-   "canal": "Grupo Firme"
-  },
-  {
-   "id": "w2C6RhQBYlg",
-   "titulo": "Jhay Cortez, J. Balvin, Bad Bunny - No Me Conoce (Remix)",
-   "pos": 49,
-   "canal": "JhayCortezVEVO"
-  },
-  {
-   "id": "1_zgKRBrT0Y",
-   "titulo": "Pedro Capó, Farruko - Calma (Remix - Official Video)",
-   "pos": 50,
-   "canal": "capoVEVO"
-  },
-  {
-   "id": "jZGpkLElSu8",
-   "titulo": "KAROL G, Shakira - TQG (Official Video)",
-   "pos": 51,
-   "canal": "KarolGVEVO"
-  },
-  {
-   "id": "UWV41yEiGq0",
-   "titulo": "Diles - Bad Bunny, Ozuna, Farruko, Arcangel, Ñengo Flow",
-   "pos": 52,
-   "canal": "Hear This Music"
+   "canal": "Anuel AA"
   },
   {
    "id": "Upwv_9hJbAs",
    "titulo": "Ozuna x De La Rose - Malas Ideas  (Video Oficial)",
-   "pos": 53,
+   "pos": 49,
    "canal": "Ozuna"
   },
   {
-   "id": "wnJ6LuUFpMo",
-   "titulo": "J Balvin, Willy William - Mi Gente (Official Video)",
+   "id": "isVVGW7MBas",
+   "titulo": "Grupo Firme - Al Final Del Día (Video Oficial)",
+   "pos": 50,
+   "canal": "Grupo Firme"
+  },
+  {
+   "id": "orEaBAoZoTk",
+   "titulo": "Romeo Santos, Prince Royce - La Última Bachata (Official Video)",
+   "pos": 51,
+   "canal": "Romeo Santos"
+  },
+  {
+   "id": "1lOvAvBlzSM",
+   "titulo": "Anuel AA | SE TOCO EL T*TITO CON MI GL*CK (Video Oficial)",
+   "pos": 52,
+   "canal": "Anuel AA"
+  },
+  {
+   "id": "1_zgKRBrT0Y",
+   "titulo": "Pedro Capó, Farruko - Calma (Remix - Official Video)",
+   "pos": 53,
+   "canal": "capoVEVO"
+  },
+  {
+   "id": "UStUu4Ew3SU",
+   "titulo": "Fuerza Regida - ANSIEDAD (VIDEO OFICIAL)",
    "pos": 54,
-   "canal": "jbalvinVEVO"
+   "canal": "FUERZA REGIDA"
   },
   {
-   "id": "Lg_Pn45gyMs",
-   "titulo": "Aventura - Ella y Yo (ft. Don Omar)",
+   "id": "W069xaYzf2o",
+   "titulo": "Ryan Castro \"Richy\" & SOG - MODITA ANTIGUA (Video Oficial)",
    "pos": 55,
-   "canal": "Aventura"
+   "canal": "Ryan Castro"
   },
   {
-   "id": "CbEst0K063c",
-   "titulo": "Myke Towers, Farruko, Arcangel, Sech & Zion - Si Se Da Remix (Video Oficial)",
+   "id": "jZGpkLElSu8",
+   "titulo": "KAROL G, Shakira - TQG (Official Video)",
    "pos": 56,
-   "canal": "Myke Towers"
+   "canal": "KarolGVEVO"
   },
   {
-   "id": "MYFFA242azM",
-   "titulo": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - OLIVIA LA FLAKA [Oficial Video]",
+   "id": "w2C6RhQBYlg",
+   "titulo": "Jhay Cortez, J. Balvin, Bad Bunny - No Me Conoce (Remix)",
    "pos": 57,
-   "canal": "Natanael Cano"
-  },
-  {
-   "id": "VRUjdlCynU0",
-   "titulo": "Arcángel, Sech - Sigues Con Él (Video Oficial)",
-   "pos": 58,
-   "canal": "Arcangel"
+   "canal": "JhayCortezVEVO"
   },
   {
    "id": "8c7KOGxeY3w",
    "titulo": "Becky G - POR EL CONTRARIO (Performance Video) ft. Ángela Aguilar, Leonardo Aguilar",
-   "pos": 59,
+   "pos": 58,
    "canal": "BeckyGVEVO"
   },
   {
-   "id": "nYnLVWXmRm8",
-   "titulo": "La Oreja de Van Gogh - Rosas (Vídeo Oficial)",
+   "id": "UWV41yEiGq0",
+   "titulo": "Diles - Bad Bunny, Ozuna, Farruko, Arcangel, Ñengo Flow",
+   "pos": 59,
+   "canal": "Hear This Music"
+  },
+  {
+   "id": "CbEst0K063c",
+   "titulo": "Myke Towers, Farruko, Arcangel, Sech & Zion - Si Se Da Remix (Video Oficial)",
    "pos": 60,
-   "canal": "LODVGVEVO"
+   "canal": "Myke Towers"
   }
  ],
  "chart_semanal_co": [
@@ -3108,7 +3113,7 @@
   {
    "pos": 31,
    "titulo": "Oscar Maydon - Tu Boda",
-   "id": null
+   "id": "_ymicn0_GYc"
   },
   {
    "pos": 32,
@@ -3207,22 +3212,22 @@
   }
  ],
  "stats": {
-  "videos_verificados": 332,
+  "videos_verificados": 330,
   "descartados_oembed": 0,
   "sin_verificar_por_error_red": 0,
   "novedades_por_fuente": {
-   "rss": 148
+   "rss": 149
   },
-  "segundos": 6.2,
+  "segundos": 2.8,
   "avisos": [
    "sin datos: Elevation Worship (UCSf-NCzjwcnXErUBW_qeFvA)",
    "sin datos: Them & I (UCa0PAgZ4tHl-XQXWRA8bGwg)",
+   "sin datos: Cemeteries (UCmJc--j9kQd83S0azxFnG6g)",
    "sin datos: Rxseboy (UCx4K56ccgugBVZPxxeFhq8w)",
    "sin datos: Tercer Cielo (UCpjVUrVVNPxFegat_FxrxCw)",
+   "sin datos: Porta (UCjyx5ROt2HsFf-e4Qt5LAhg)",
    "sin datos: Genesis Benavides (UCnQTtadDaCkoJMEa3PucE8Q)",
-   "sin datos: Cemeteries (UCmJc--j9kQd83S0azxFnG6g)",
-   "sin datos: Gateway Worship Español (UCvZgp9cvnS3P_T7KsfrgOyg)",
-   "sin datos: Porta (UCjyx5ROt2HsFf-e4Qt5LAhg)"
+   "sin datos: Gateway Worship Español (UCvZgp9cvnS3P_T7KsfrgOyg)"
   ],
   "conservadas_de_la_version_anterior": []
  }
